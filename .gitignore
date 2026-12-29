@@ -1,0 +1,16 @@
+.env
+.venv/
+.venv-check/
+__pycache__/
+*.pyc
+*.sqlite3
+db.sqlite3
+backend/media/
+backend/staticfiles/
+backend/test-media/
+node_modules/
+dist/
+.vite/
+coverage/
+.pytest_cache/
+.DS_Store
